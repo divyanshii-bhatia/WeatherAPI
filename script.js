@@ -1,4 +1,4 @@
-api="af736dadd324ecdf6b63c08b51bd26d5";
+let api="af736dadd324ecdf6b63c08b51bd26d5";
 // Live Date & Time
 function updateClock() {
     let now = new Date();
